@@ -30,7 +30,7 @@ export function InstallPWAComponent(props: Readonly<InstallPWAComponentProps>): 
         
         window.addEventListener('beforeinstallprompt', handler);
 
-        return () => window.removeEventListener('transitionend', handler);
+        return () => window.removeEventListener('beforeinstallprompt', handler);
     }, []);
 
     const dialogGenerator: (controller: boolean, onClose: () => void) => JSX.Element = useCallback((controller: boolean, onClose: () => void) => {

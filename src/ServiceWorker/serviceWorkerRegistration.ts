@@ -63,8 +63,8 @@ function registerValidSW(swUrl: string, config?: Config) {
     .register(swUrl)
     .then((registration) => {
       // check for updates periodically
-  +   // every 2nd minute
-  +   setInterval(() => {
+      // every 2nd minute
+      setInterval(() => {
         registration.update();
         console.log('Checked for update...');
       }, 1000 * 60 * 2);
